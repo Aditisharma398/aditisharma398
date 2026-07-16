@@ -57,8 +57,8 @@
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/your-link/
-- 📧 Email: your-email@example.com
+- 💼 LinkedIn: https://www.linkedin.com/in/aditi-sharma-409211338/
+- 📧 Email: aditivaish.28@gmail.com
 
 ---
 
